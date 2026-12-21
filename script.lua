@@ -151,7 +151,7 @@ local DEFAULT_CONFIG = {
 		UseRemote    = false,              -- false = dispara con gun:Activate (legitimo y seguro)
 	},
 	ESP = {
-		Enabled        = true,
+		Enabled        = false,
 		ToggleKey      = Enum.KeyCode.N,   -- tecla rapida para activar/desactivar ESP
 		Boxes          = true,
 		FilledBoxes    = false,
@@ -163,7 +163,7 @@ local DEFAULT_CONFIG = {
 		ChamsFill      = 0.5,
 		Thickness      = 1,
 		MaxDistance    = 0,                -- 0 = sin limite
-		Rainbow        = false,
+		Rainbow        = true,
 		ColorMurderer  = Color3.fromRGB(255, 60, 60),
 		ColorSheriff   = Color3.fromRGB(60, 130, 255),
 		ColorNeutral   = Color3.fromRGB(230, 230, 230),
